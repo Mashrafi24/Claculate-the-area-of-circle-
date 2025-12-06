@@ -1,0 +1,29 @@
+public class ChXEx11 {
+
+    private double radius;   // variable
+
+    // set radius
+    public void setRadius(double r) {
+        radius = r;
+    }
+
+    // get radius
+    public double getRadius() {
+        return radius;
+    }
+
+    // compute area
+    public double computeArea() {
+        return Math.PI * radius * radius;
+    }
+
+    // test
+    public static void main(String[] args) {
+        ChXEx11 c = new ChXEx11();
+
+        c.setRadius(5);  // give radius
+        System.out.println("Radius = " + c.getRadius());
+
+        System.out.println("Area = " + c.computeArea());
+    }
+}
